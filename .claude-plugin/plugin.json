@@ -1,0 +1,8 @@
+{
+  "name": "design-workflow-skills",
+  "description": "Six compact design-workflow skills: visual foundations, 7-lens critique, forms and interaction UX, UX writing and rationale, developer handoff specs, and design QA with a WCAG 2.2 audit.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://github.com/samigiman/design-workflow-skills",
+  "keywords": ["design", "ux", "ui", "accessibility", "wcag", "handoff", "critique"]
+}
